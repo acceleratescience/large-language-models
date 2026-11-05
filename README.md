@@ -95,7 +95,7 @@ Part 2 is a much more comprehensive hands-on tutorial. It is designed as a refer
 
 <div align="center">
   <p align="center">
-    <a href="https://docs.science.ai.cam.ac.uk/hands-on-llms"><strong>Hands On Course »</strong></a>
+    <a href="https://github.com/acceleratescience/hands-on-llms/"><strong>Hands On Course »</strong></a>
 
   </p>
 </div>
